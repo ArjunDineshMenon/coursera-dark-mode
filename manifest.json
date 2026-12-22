@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Dark Mode for Coursera",
+  "version": "1.0.0",
+  "description": "A dark theme for Coursera lessons, transcripts, and summaries.",
+  "permissions": ["storage"],
+  "icons": {
+    "16": "icons/moon-16.png",
+    "32": "icons/moon-32.png",
+    "48": "icons/moon-48.png",
+    "128": "icons/moon-128.png"
+  },
+  "action": {
+    "default_title": "Dark Mode for Coursera",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.coursera.org/*"],
+      "js": ["vendor/darkreader.js", "content.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ]
+}

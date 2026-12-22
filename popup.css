@@ -1,0 +1,90 @@
+:root {
+    color-scheme: dark;
+    background: #15181f;
+    color: #f1f2fa;
+    font: 14px/1.45 system-ui, sans-serif;
+}
+
+body { margin: 0; }
+
+main {
+    box-sizing: border-box;
+    width: 292px;
+    padding: 18px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.25;
+}
+
+.setting {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 10px 12px;
+    border: 1px solid #3a4152;
+    border-radius: 12px;
+    background: #212631;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+input {
+    appearance: none;
+    box-sizing: border-box;
+    width: 42px;
+    height: 24px;
+    margin: 0;
+    padding: 3px;
+    border: 1px solid #8892a8;
+    border-radius: 16px;
+    background: #373f51;
+    cursor: inherit;
+}
+
+input::before {
+    display: block;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #f1f2fa;
+    content: '';
+}
+
+input:checked {
+    border-color: #b3c1ff;
+    background: #b3c1ff;
+}
+
+input:checked::before {
+    margin-inline-start: 18px;
+    background: #202a4f;
+}
+
+input:focus-visible {
+    outline: 2px solid #b3c1ff;
+    outline-offset: 4px;
+}
+
+input:disabled { opacity: 0.55; }
+
+@media (forced-colors: active) {
+    input { appearance: auto; }
+    input::before { display: none; }
+}
+
+#status {
+    margin: 10px 2px 0;
+    color: #bec6d7;
+    font-size: 12px;
+}
