@@ -1,4 +1,4 @@
-# Dark Mode for Coursera
+# Dark Mode for Coursera!
 
 This extension gives Coursera a dark theme for lessons, transcripts, summaries, and other pages on `coursera.org`. It starts off, remembers your choice in the current browser profile, and updates open Coursera tabs when you toggle it. The theme engine recolors page styles and keeps video and photos in their original colors.
 
