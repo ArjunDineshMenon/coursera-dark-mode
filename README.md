@@ -2,7 +2,7 @@
 
 This extension gives Coursera a dark theme for lessons, transcripts, summaries, and other pages on `coursera.org`. It starts off, remembers your choice in the current browser profile, and updates open Coursera tabs when you toggle it. The theme engine recolors page styles and keeps video and photos in their original colors.
 
-## Install in Chrome, Edge, or Brave
+## Install in Chrome, Edge, or Brave!
 
 1. Open your browser’s extensions page by entering `chrome://extensions`, `edge://extensions`, or `brave://extensions` in the address bar.
 2. Turn on **Developer mode** and choose **Load unpacked**.
@@ -13,6 +13,6 @@ The extension saves only your toggle preference. The theme engine runs locally a
 
 Some embedded content comes from sites outside Coursera and follows its own theme.
 
-## Theme engine
+## Theme engine!
 
 Thi!s project bundles the MIT-licensed [Dark Reader API](https://github.com/darkreader/darkreader), version 4.9.135, from the `darkreader` npm package. The bundled copy uses a local messaging object for its internal resource requests so it leaves the browser runtime API intact. See [the bundled license](vendor/LICENSE).
