@@ -15,4 +15,4 @@ Some embedded content comes from sites outside Coursera and follows its own them
 
 ## Theme engine
 
-This project bundles the MIT-licensed [Dark Reader API](https://github.com/darkreader/darkreader), version 4.9.135, from the `darkreader` npm package. The bundled copy uses a local messaging object for its internal resource requests so it leaves the browser runtime API intact. See [the bundled license](vendor/LICENSE).
+Thi!s project bundles the MIT-licensed [Dark Reader API](https://github.com/darkreader/darkreader), version 4.9.135, from the `darkreader` npm package. The bundled copy uses a local messaging object for its internal resource requests so it leaves the browser runtime API intact. See [the bundled license](vendor/LICENSE).
